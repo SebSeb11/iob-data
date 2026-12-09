@@ -4,10 +4,10 @@ document.getElementById("temperature").innerHTML = `
        alt="Temp"
        style="width:20px; height:20px; object-fit:contain;">
   <span style="font-size: 1rem; font-weight: bold;">
-    11.3 °C
+    12.3 °C
   </span>
   <span style="font-size: 0.5rem;">
-    (09.12.26, 04:41)
+    (09.12.26, 05:00)
   </span>
 </div>
 `;
